@@ -1,0 +1,1 @@
+Work all new free make.fun bounties autonomously following the six-step workflow (scout, research rules/top board, build fresh code, test/mock-judge, verify checks green, submit and learn); skip paid bounties; report only results.
